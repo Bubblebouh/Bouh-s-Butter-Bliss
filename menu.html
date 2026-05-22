@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Sweet Treats Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+</nav>
+
+<div class="hero mini-hero">
+    <h1>Our Sweet Menu</h1>
+    <p>Freshly baked daily — made with love</p>
+</div>
+
+<!-- Interactive Menu with filter buttons and slideshow card detail -->
+<div class="section">
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="cupcakes">Cupcakes</button>
+        <button class="filter-btn" data-category="tarts">Tarts</button>
+        <button class="filter-btn" data-category="cookies">Cookies</button>
+    </div>
+
+    <div class="grid menu-grid" id="menuGrid">
+        <div class="card menu-item" data-category="cupcakes">
+            <img src="images/Cupcake Menu.jpg" alt="Cupcakes">
+            <div class="card-info">
+                <h3>Classic Cupcakes</h3>
+                <p class="price">₱150</p>
+                <p class="desc">Buttery cream filled cupcakes</p>
+                <button class="order-btn"><i class="fas fa-shopping-cart"></i> Order</button>
+            </div>
+        </div>
+        <div class="card menu-item" data-category="tarts">
+            <img src="images/Tarts.jpg" alt="Tarts">
+            <div class="card-info">
+                <h3>Tarts</h3>
+                <p class="price">₱200</p>
+                <p class="desc">Delicate golden sweet pastery</p>
+                <button class="order-btn"><i class="fas fa-shopping-cart"></i> Order</button>
+            </div>
+        </div>
+        <div class="card menu-item" data-category="cookies">
+            <img src="images/Cookies Menu.jpg" alt="Cookies">
+            <div class="card-info">
+                <h3>Cookies</h3>
+                <p class="price">₱180</p>
+                <p class="desc">Chewy, gooey and heavenly</p>
+                <button class="order-btn"><i class="fas fa-shopping-cart"></i> Order</button>
+            </div>
+        </div>
+        <div class="card menu-item" data-category="eclairs">
+            <img src="images/Eclairs Menu.jpg" alt="Eclairs">
+            <div class="card-info">
+                <h3>French Eclairs</h3>
+                <p class="price">₱300</p>
+                <p class="desc">Fresh strawberry eclair delight</p>
+                <button class="order-btn"><i class="fas fa-shopping-cart"></i> Order</button>
+            </div>
+        </div>
+        <div class="card menu-item" data-category="donuts">
+            <img src="images/Donuts Menu.jpg" alt="Donuts">
+            <div class="card-info">
+                <h3>Rainbow Donuts</h3>
+                <p class="price">₱180</p>
+                <p class="desc">Golden, fluffy and sweet indulgence</p>
+                <button class="order-btn"><i class="fas fa-shopping-cart"></i> Order</button>
+            </div>
+        </div>
+        <div class="card menu-item" data-category="boba">
+            <img src="images/Boba Menu.jpg" alt="Boba">
+            <div class="card-info">
+                <h3>Blueberry Boba Tea</h3>
+                <p class="price">₱80</p>
+                <p class="desc">Bursting cool berry-infused tea</p>
+                <button class="order-btn"><i class="fas fa-shopping-cart"></i> Order</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Daily special slideshow (mini carousel) -->
+<div class="daily-special">
+    <h2><i class="fas fa-star"></i> Today's Specials <i class="fas fa-star"></i></h2>
+    <div class="specials-carousel">
+        <button class="carousel-prev"><i class="fas fa-angle-left"></i></button>
+        <div class="carousel-container">
+            <div class="carousel-track">
+                <div class="special-card"><img src="images/Special Boba Tea.jpg" alt="Special Boba Tea"><p>Buy 2 Cupcakes get 1 Free Boba!</p></div>
+                <div class="special-card"><img src="images/Special Popsicles.jpg" alt="Special Popsicles"><p>Get half the price on any popsicle purchase!</p></div>
+                <div class="special-card"><img src="images/Cupcakes.jpg" alt="Special Cupcake"><p>S'mores Cupcake - Limited Edition!</p></div>
+            </div>
+        </div>
+        <button class="carousel-next"><i class="fas fa-angle-right"></i></button>
+    </div>
+</div>
+
+<footer>© 2026 Bouh's Butter & Bliss</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

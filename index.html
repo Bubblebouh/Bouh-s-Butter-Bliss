@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Sweet Treats Bakery | Bouh's Butter & Bliss</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons (optional but adds visual charm) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- INDEX PAGE (HOME) - Enhanced with animations & slideshow -->
+<!-- ============================================= -->
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+</nav>
+
+<!-- HERO Slideshow (automatic image slider) -->
+<div class="hero-slideshow" id="heroSlideshow">
+    <div class="slide active" style="background-image: url('images/Banner.png');"></div>
+    <div class="slide" style="background-image: url('images/Tart.jpg');"></div>
+    <div class="slide" style="background-image: url('images/Cookies.jpg');"></div>
+    <div class="slide-overlay">
+        <h1>Freshly Baked Happiness</h1>
+        <p>Every bite, a moment of bliss</p>
+    </div>
+    <button class="slide-prev" id="slidePrev"><i class="fas fa-chevron-left"></i></button>
+    <button class="slide-next" id="slideNext"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<div class="section fade-in">
+    <h2>Curated Delights</h2>
+    <div class="grid">
+        <div class="card animate-card">
+            <img src="images/Eclairs.jpg" alt="Eclairs">
+            <h3>Eclairs</h3>
+            <p>Crisp pastry with classic filling</p>
+        </div>
+        <div class="card animate-card">
+            <img src="images/Tarts.jpg" alt="Tarts">
+            <h3>Tarts</h3>
+            <p>Buttery crust with fresh fruit filling</p>
+        </div>
+        <div class="card animate-card">
+            <img src="images/Cupcakes.jpg" alt="Cupcakes">
+            <h3>Cupcakes</h3>
+            <p>Fluffy, frosty and unforgettable</p>
+        </div>
+    </div>
+</div>
+
+<!-- Banner image with subtle zoom effect -->
+<div class="image-banner zoom-banner">
+    <img src="images/Logo 2.png" alt="Bakery banner">
+    <div class="banner-text">Made with Love Every Day</div>
+</div>
+
+<div class="section fade-in">
+    <h2>Why Choose Us</h2>
+    <div class="grid">
+        <div class="card icon-card">
+            <img src="images/Expert bakers.png" alt="Expert Bakers">
+            <h3><i class="fas fa-award"></i> Expert Bakers</h3>
+            <p>Decades of passion in every recipe</p>
+        </div>
+        <div class="card icon-card">
+            <img src="images/Cozy Environment.png" alt="Cozy Environment">
+            <h3><i class="fas fa-home"></i> Cozy Environment</h3>
+            <p>Warm, welcoming, like home</p>
+        </div>
+        <div class="card icon-card">
+            <img src="images/Fresh Ingredients.png" alt="Fresh Ingredients">
+            <h3><i class="fas fa-leaf"></i> Fresh Ingredients</h3>
+            <p>Locally sourced, naturally delicious</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Bouh's Butter & Bliss</p>
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Sweet Treats Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+</nav>
+
+<div class="hero gallery-hero">
+    <h1>Sweet Gallery</h1>
+    <p>Moments of bliss, captured in every bite</p>
+</div>
+
+<!-- Lightbox Gallery with detailed captions & filters -->
+<div class="section">
+    <div class="gallery-filter">
+        <button class="gallery-filter-btn active" data-filter="all">All</button>
+        <button class="gallery-filter-btn" data-filter="cookies">Cookies</button>
+        <button class="gallery-filter-btn" data-filter="cupcakes">Cupcakes</button>
+        <button class="gallery-filter-btn" data-filter="tarts">Tarts & Eclairs</button>
+    </div>
+    
+    <div class="gallery-enhanced" id="enhancedGallery">
+        <div class="gallery-item" data-category="cookies">
+            <img src="images/Strawberry Cookies.jpg" alt="Strawberry Cookies">
+            <div class="gallery-caption">
+                <h3>Strawberry Cookies</h3>
+                <p>Classic comfort, baked to golden perfection</p>
+                <span class="gallery-price">₱180/dozen</span>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="cupcakes">
+            <img src="images/Cupcake S’mores .jpg" alt="Cupcake S'mores">
+            <div class="gallery-caption">
+                <h3>S'mores Cupcake</h3>
+                <p>Toasted marshmallow, graham base, chocolate heart</p>
+                <span class="gallery-price">₱250/dozen</span>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="tarts">
+            <img src="images/French eclairs.jpg" alt="Eclairs">
+            <div class="gallery-caption">
+                <h3>French Eclairs</h3>
+                <p>Silky chocolate cream & shiny glaze</p>
+                <span class="gallery-price">₱400/dozen</span>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="tarts">
+            <img src="images/Lemon Tart.jpg" alt="Lemon Tart">
+            <div class="gallery-caption">
+                <h3>Lemon Tart</h3>
+                <p>Bright citrus curd, delicate meringue kiss</p>
+                <span class="gallery-price">₱250</span>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="cupcakes">
+            <img src="images/Oreo Cupcake.jpg" alt="Oreo Cupcakes">
+            <div class="gallery-caption">
+                <h3>Oreo Obsession</h3>
+                <p>Cookies & cream with whipped topping</p>
+                <span class="gallery-price">₱180/dozen</span>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="Boba">
+            <img src="images/Strawberry vanilla boba tea.jpg" alt="Boba">
+            <div class="gallery-caption">
+                <h3>Strawberry Bliss</h3>
+                <p>Sweet strawberry bits drizzle tea</p>
+                <span class="gallery-price">₱125</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Lightbox Modal (click on any image) -->
+<div id="lightboxModal" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-img" id="lightboxImg">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+    <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<footer>© 2026 Bouh's Butter & Bliss</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
